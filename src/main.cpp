@@ -13,8 +13,8 @@
 const char *WIFI_SSID = "Tinkered-GUEST";
 const char *WIFI_PASS = "";
 #else
-const char *WIFI_SSID = "theduc";
-const char *WIFI_PASS = "theductheduc";
+const char *WIFI_SSID = "your-wifi-name";
+const char *WIFI_PASS = "your-wifi-password";
 #endif
 
 const char *MQTT_HOST = "broker.hivemq.com";
